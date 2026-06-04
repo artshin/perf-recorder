@@ -52,11 +52,11 @@
   },
   "devDependencies": {
     "@rozenite/vite-plugin": "1.10.0",
-    "@types/react": "~19.0.14",
+    "@types/react": "~19.2.16",
     "eslint": "^9.36.0",
     "eslint-config-universe": "^15.0.3",
     "prettier": "^3.4.2",
-    "react": "19.2.0",
+    "react": "19.2.7",
     "react-dom": "19.2.0",
     "react-native": "0.85.3",
     "react-native-web": "^0.20.0",
