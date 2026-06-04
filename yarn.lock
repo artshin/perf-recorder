@@ -2861,27 +2861,34 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.4.tgz#da4f1676d87e2bdf744291b504b0ab79550c3e61"
   integrity sha512-QVTUovf40zgTqlFVrKA1uXMVvU2QWEFWfAH8Wdc48IxLvrJMQVMBRjuQyUpzZCDkakImib9eVazbWlC6ksWtJw==
 
-"@rozenite/agent-bridge@1.10.0":
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/@rozenite/agent-bridge/-/agent-bridge-1.10.0.tgz#fe69b85ba706cfce137099baba53c03908fb0ef7"
-  integrity sha512-Rnfr85m3Ya91VG5r1x9+gSJ5gOCZLw4Yec0zBijdUSXxhH9LoChIuniG41hgxBYYKvMG22oeJnpI2atMdzFAgw==
+"@rozenite/agent-bridge@1.11.0":
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@rozenite/agent-bridge/-/agent-bridge-1.11.0.tgz#05a546421dd07b1e3f9da63edc81f1e71f61b56b"
+  integrity sha512-jrZEhExcBnIjcwmvnlNUpOVNiam+Gf7/u5Gd8aHjmopunmuuxBRec2J3JszVT4D7BXQpFTMLgU9RkepkZamXDQ==
   dependencies:
-    "@rozenite/agent-shared" "1.10.0"
-    "@rozenite/plugin-bridge" "1.10.0"
+    "@rozenite/agent-shared" "1.11.0"
+    "@rozenite/plugin-bridge" "1.11.0"
     tslib "^2.3.0"
 
-"@rozenite/agent-sdk@1.10.0":
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/@rozenite/agent-sdk/-/agent-sdk-1.10.0.tgz#eeec61c61e7eca59789e757ceb3168a37ea4762f"
-  integrity sha512-mbkOuHm72eYUwkOQWbyZp3Dddp0X0juOGoCFz0njGq67CFZSQk13dGRvNbcvWpvUuUIYfhYVcJ51Ro8NGfrNtw==
+"@rozenite/agent-sdk@1.11.0":
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@rozenite/agent-sdk/-/agent-sdk-1.11.0.tgz#902c2ff6560ee311ea02d05470d53148dea71ab4"
+  integrity sha512-OUoZjC4qrlTeYMhYhPCX7O+yBaN3OfaS4LZp2hg4DLnKTyDyQuQ41OMB4Oxc72S1gCiMTsWu3QQCZKaiigxfUg==
   dependencies:
-    "@rozenite/agent-shared" "1.10.0"
+    "@rozenite/agent-shared" "1.11.0"
     tslib "^2.3.0"
 
 "@rozenite/agent-shared@1.10.0":
   version "1.10.0"
   resolved "https://registry.yarnpkg.com/@rozenite/agent-shared/-/agent-shared-1.10.0.tgz#efc6f73e40731df31a7dca7e4abb50f512ba4861"
   integrity sha512-iZimNxQFE0qsF4nucVYLt1AYrI6WRXlscL6QVHKkfaI0/AdI14cdGbJEoxuS7Twpkru4/4v0QScsM1OIPZxgqg==
+  dependencies:
+    tslib "^2.3.0"
+
+"@rozenite/agent-shared@1.11.0":
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@rozenite/agent-shared/-/agent-shared-1.11.0.tgz#8b0d96df7d3d5a85dedbc3781f81a2a5720f0299"
+  integrity sha512-7sU7+cYu/mv1MCcuJovYPmzuzlmT7KOeUexj/9SoKfpz6gbZ/WPJyaIcrA0aisXJq0dkWlDcPYDsdqtm8ZgKnw==
   dependencies:
     tslib "^2.3.0"
 
@@ -2907,10 +2914,10 @@
     tslib "^2.3.0"
     ws "^8.18.3"
 
-"@rozenite/plugin-bridge@1.10.0":
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/@rozenite/plugin-bridge/-/plugin-bridge-1.10.0.tgz#7ba3b62e974df91bf07e89bb21b8b4a50c897305"
-  integrity sha512-kUu4UdDOoemJqB8wxfDaSgGKQuPjJPYCiC0QU5c/tNp16dIzrSA4IX12c7bYzkeM55YMU17MXnXpXH1MEGW1qw==
+"@rozenite/plugin-bridge@1.11.0":
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@rozenite/plugin-bridge/-/plugin-bridge-1.11.0.tgz#f97d23eb1e7cb672b93c0b0ddf451a2adea29d27"
+  integrity sha512-Zz/YypV/cgNabuenVX2vKAxgTfgxaBluQuam498ILNJFpFSr2YJGt6/muUpeqxX75aH719R438si1zBMmO3dgA==
   dependencies:
     tslib "^2.3.0"
 
@@ -2925,6 +2932,11 @@
   version "1.10.0"
   resolved "https://registry.yarnpkg.com/@rozenite/tools/-/tools-1.10.0.tgz#0c75068393587cb117c87ef04e2e2d54857a778a"
   integrity sha512-tbEz6fc7yXMCzRQwHQIOasaj/XvKVG/m+fnegl6sP8SVMR+xP141Zw6rMJS3OD5AO1ln1mH4CY78dpnPt7td1A==
+
+"@rozenite/tools@1.11.0":
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/@rozenite/tools/-/tools-1.11.0.tgz#abc2fd5e5529377a4f0eecd773c20743b280bd82"
+  integrity sha512-sm+thmFGcSIYKq8L6KqvcCAD2aG+ajvtZ+ij9LtDvkHbl+kRgKg+FcmdRNzE8brPMKcMwG8eWZWvdw+Zd/OIcA==
 
 "@rozenite/vite-plugin@1.10.0":
   version "1.10.0"
@@ -8786,15 +8798,15 @@ router@^2.2.0:
     parseurl "^1.3.3"
     path-to-regexp "^8.0.0"
 
-rozenite@1.10.0:
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/rozenite/-/rozenite-1.10.0.tgz#bbaea9918e001344a4bf6f8024e74ad8af538e05"
-  integrity sha512-dg2xfiZtmy/S1A/vHj85IIFazrcZaBgAqxdJSbKpbTLZ7Fi7Avx1/LWHR8O/vKP2OyPZ6JO6BEZauhaX+r+uHw==
+rozenite@1.11.0:
+  version "1.11.0"
+  resolved "https://registry.yarnpkg.com/rozenite/-/rozenite-1.11.0.tgz#b70fba30a1284b286c8207564b189858de388abe"
+  integrity sha512-/0wIMErDDOIOaYXuNSdvegiw6Z+RAko1WwdU1SwyxBYj7bExzzGIFX00LZRB8+EEr63OjisXMLL/3m/C1IKPpg==
   dependencies:
     "@clack/prompts" "^0.11.0"
-    "@rozenite/agent-sdk" "1.10.0"
-    "@rozenite/agent-shared" "1.10.0"
-    "@rozenite/tools" "1.10.0"
+    "@rozenite/agent-sdk" "1.11.0"
+    "@rozenite/agent-shared" "1.11.0"
+    "@rozenite/tools" "1.11.0"
     commander "^14.0.0"
     ejs "^3.1.10"
     is-unicode-supported "^2.1.0"
