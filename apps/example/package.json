@@ -15,7 +15,7 @@
   "dependencies": {
     "@artshin/expo-perf-recorder": "*",
     "@artshin/rozenite-perf-recorder": "*",
-    "expo": "~56.0.5",
+    "expo": "~56.0.9",
     "react": "19.2.6",
     "react-native": "0.85.3",
     "react-native-safe-area-context": "~5.7.0"
