@@ -51,17 +51,17 @@
     "react": ">=18.0.0"
   },
   "devDependencies": {
-    "@rozenite/vite-plugin": "1.10.0",
+    "@rozenite/vite-plugin": "1.13.0",
     "@types/react": "~19.0.14",
-    "eslint": "^9.36.0",
-    "eslint-config-universe": "^15.0.3",
-    "prettier": "^3.4.2",
+    "eslint": "^10.7.0",
+    "eslint-config-universe": "^16.0.0",
+    "prettier": "^3.9.6",
     "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "react-dom": "19.2.8",
     "react-native": "0.85.3",
-    "react-native-web": "^0.20.0",
-    "rozenite": "1.10.0",
-    "typescript": "~5.8.3",
-    "vite": "^6.3.5"
+    "react-native-web": "^0.21.2",
+    "rozenite": "1.13.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.1.5"
   }
 }
