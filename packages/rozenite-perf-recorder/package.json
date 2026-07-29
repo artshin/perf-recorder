@@ -58,7 +58,7 @@
     "prettier": "^3.4.2",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "react-native": "0.85.3",
+    "react-native": "0.86.2",
     "react-native-web": "^0.20.0",
     "rozenite": "1.10.0",
     "typescript": "~5.8.3",
